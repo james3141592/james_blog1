@@ -670,10 +670,16 @@ iframe {
    max-width: 100%;
    max-height: 20%;
 }
+.maps iframe {
+   max-width: 100%;
+   max-height: 220px;
+   box-shadow: 0 0 20px gainsboro;
+}
 .video-container {
    /* max-width: 100%;
    max-height: 220px; */
    justify-content: center;
+   scale: 0.8;
 }
 
 .video {
@@ -735,10 +741,16 @@ main {
 }
 .contact-container {
    justify-content: center;
+   flex-direction: column;
+   align-items: center;
+   gap: 20px;
 
 }
 .illustration-img {
    display: none;
+   display: block;
+   max-width: 90%;
+   height: auto;
 }
 .modal {
    display: flex;
@@ -757,4 +769,3 @@ main {
    max-width: 20%;
 }
 }
-/* hello */
